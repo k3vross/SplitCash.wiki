@@ -20,8 +20,8 @@
 | `category`        | string       | not null, indexed             |
 | `amount`          | float        | not null                      |
 | `description`     | string       | not null                      |
-| `loaner_id`       | integer      | not null, indexed             |
-| `borrower_id`     | integer      | not null, indexed             |
+| `loaner_id`       | integer      | not null, indexed, foreign key|
+| `borrower_id`     | integer      | not null, indexed, foreign key|
 | `split_type`      | string       | not null, indexed             |
 | `created_at`      | datetime     | not null                      |
 | `updated_at`      | datetime     | not null                      |
@@ -35,8 +35,8 @@
 | :---              |    :----:    |          ---:                 |
 | `id`              | integer      | not null, primary key         |
 | `body`            | string       | not null                      |
-| `author_id`       | integer      | not null, indexed             |
-| `transaction_id`  | integer      | not null, indexed             |
+| `author_id`       | integer      | not null, indexed, foreign key|
+| `transaction_id`  | integer      | not null, indexed, foreign key|
 | `created_at`      | datetime     | not null                      |
 | `updated_at`      | datetime     | not null                      |
 * author_id references `users`
