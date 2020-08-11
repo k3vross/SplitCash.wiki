@@ -21,16 +21,41 @@
     bills: {
       1: {
         id: 1,
+        category: "food",
         description: "taco bell",
-        authoredChirpIds: [1, 3],
-        likedChirpIds: [1],       
+        amount: 12.50,
+        loanerId: 1,
+        borrowewId: 2,
+        splitType: "half"
       },
       2: {
-        id: 25,
-        username: "blue_toucan",
-        authoredChirpIds: [2],
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
-        likedChirpIds: [1,3], 
+        id: 2,
+        category: "bills",
+        description: "pg&e",
+        amount: 70.50,
+        loanerId: 1,
+        borrowerId: 2,
+        splitType: "full-amount"
+      }
+    },
+    comments: {
+      1: {
+        id: 1,
+        category: "food",
+        description: "taco bell",
+        amount: 12.50,
+        loanerId: 1,
+        borrowewId: 2,
+        splitType: "half"
+      },
+      2: {
+        id: 2,
+        category: "bills",
+        description: "pg&e",
+        amount: 70.50,
+        loanerId: 1,
+        borrowerId: 2,
+        splitType: "full-amount"
       }
     },
   },
