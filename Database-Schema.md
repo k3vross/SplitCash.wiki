@@ -17,6 +17,9 @@
 | **column name**   | **datatype** | **details**                   |
 | :---              |    :----:    |          ---:                 |
 | `id`              | integer      | not null, primary key         |
+| `category`        | string       | not null, indexed             |
+| `amount`          | float        | not null                      |
+| `description`     | string       | not null                      |
 | `loaner_id`       | integer      | not null, indexed             |
 | `borrower_id`     | integer      | not null, indexed             |
 | `created_at`      | datetime     | not null                      |
