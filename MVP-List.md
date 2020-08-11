@@ -13,6 +13,7 @@
 # **4. Bills (2 days)**
 * Users can post transactions
 * Users can see their total owed
+* CRUD for all bills
 
 # **5. Transaction History (2 days)**
 * Users can see all previous transactions
