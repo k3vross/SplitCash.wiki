@@ -22,6 +22,7 @@
 | `description`     | string       | not null                      |
 | `loaner_id`       | integer      | not null, indexed             |
 | `borrower_id`     | integer      | not null, indexed             |
+| `split_type`      | string       | not null, indexed             |
 | `created_at`      | datetime     | not null                      |
 | `updated_at`      | datetime     | not null                      |
 * loaner_id references `users`
