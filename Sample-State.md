@@ -23,7 +23,7 @@
         id: 1,
         category: "food",
         description: "taco bell",
-        amount: 12.50,
+        amount: 75.50,
         loanerId: 1,
         borrowewId: 2,
         splitType: "half"
@@ -41,31 +41,22 @@
     comments: {
       1: {
         id: 1,
-        category: "food",
-        description: "taco bell",
-        amount: 12.50,
-        loanerId: 1,
-        borrowewId: 2,
-        splitType: "half"
+        body: "You bought way too much Taco Bell. I'm not paying for this!",
+        authorId: 2,
+        billId: 1
       },
       2: {
         id: 2,
-        category: "bills",
-        description: "pg&e",
-        amount: 70.50,
-        loanerId: 1,
-        borrowerId: 2,
-        splitType: "full-amount"
+        body: "Pay the bills",
+        authorId: 3,
+        billId: 2
       }
     },
   },
-  ui: {
-    loading: true/false
-  },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    billForm: ["Bill amount cannot be blank"], ["Bill description cannot be blank"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 2 }
 }
 ```
