@@ -3,3 +3,21 @@
 
 ## **API Endpoints**
 ### `users`
+* `POST /api/users` - sign up 
+
+### `friends`
+* `GET /api/friends/:id` - returns the all bill history with the associated user
+* `POST /api/friends` - make a new friend request
+
+### `session`
+* `POST` /api/session` - log in
+* `DELETE` /api/session` - log out
+
+### `bills`
+* `GET api/bills` - returns bills
+* `GET api/bills/:id` - returns bill
+* `POST api/bills` - create a new bill
+* `PATCH api/bills/:id` - edit a bill
+* `DELETE api/bills/:id` - delete a bill
+
+
