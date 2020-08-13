@@ -6,18 +6,21 @@
         id: 1,
         username: "SammyW",
         email: "s@email.com",
+        friendships: [1, 2],
         bills: [1, 2]
       },
       2: {
         id: 2,
         username: "MikeyM",
         email: "m@email.com",
+        friendships: [1],
         bills: [1]
       },
       3: {
         id: 3,
         username: "JoeyB",
         email: "j@email.com",
+        friendships: [3],
         bills: [3]
       }
     },
