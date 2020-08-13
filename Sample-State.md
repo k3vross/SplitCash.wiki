@@ -5,17 +5,34 @@
       1: {
         id: 1,
         username: "SammyW",
-        email: "s@email.com"
+        email: "s@email.com",
+        bills: [1, 2]
       },
       2: {
         id: 2,
         username: "MikeyM",
-        email: "m@email.com"
+        email: "m@email.com",
+        bills: [1]
       },
       3: {
         id: 3,
         username: "JoeyB",
-        email: "j@email.com"
+        email: "j@email.com",
+        bills: [3]
+      }
+    },
+    friendships: {
+      1: {
+        id: 1,
+        user_id: 1,
+        friend_id: 2,
+        friendship_confirmed: true,
+      },
+      2: {
+        id: 1,
+        user_id: 1,
+        friend_id: 3,
+        friendship_confirmed: false,
       }
     },
     bills: {
@@ -34,7 +51,7 @@
         description: "pg&e",
         amount: 70.50,
         loanerId: 1,
-        borrowerId: 2,
+        borrowerId: 3,
         splitType: "full-amount"
       }
     },
