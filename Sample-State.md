@@ -29,7 +29,7 @@
         friendship_confirmed: true,
       },
       2: {
-        id: 1,
+        id: 2,
         user_id: 1,
         friend_id: 3,
         friendship_confirmed: false,
