@@ -10,8 +10,8 @@
 * `POST /api/friends` - make a new friend request
 
 ### `session`
-* `POST` /api/session` - log in
-* `DELETE` /api/session` - log out
+* `POST /api/session` - log in
+* `DELETE /api/session` - log out
 
 ### `bills`
 * `GET api/bills` - returns bills
