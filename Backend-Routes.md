@@ -20,4 +20,9 @@
 * `PATCH api/bills/:id` - edit a bill
 * `DELETE api/bills/:id` - delete a bill
 
+### `comments`
+* `GET api/comments/:id` - returns a comment
+* `POST api/comments` - create a new comment
+* `DELETE api/comments/:id` - delete a comment
+
 
