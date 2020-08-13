@@ -20,8 +20,8 @@
         id: 3,
         username: "JoeyB",
         email: "j@email.com",
-        friendships: [3],
-        bills: [3]
+        friendships: [2],
+        bills: [2]
       }
     },
     friendships: {
