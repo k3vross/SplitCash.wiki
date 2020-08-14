@@ -6,7 +6,7 @@
 * `POST /api/users` - sign up 
 
 ### `friends`
-* `GET /api/friends/:id` - returns the all bill history with the associated user
+* `GET /api/friends/friend_id/bills` - returns the all bill history with the associated user
 * `POST /api/friends` - make a new friend request
 * `DESTROY /api/friends/:id` - remove a friend
 
