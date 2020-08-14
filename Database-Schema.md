@@ -18,7 +18,7 @@
 | **column name**        | **datatype** | **details**                   |
 | :---                   |    :----:    |          ---:                 |
 | `id`                   | integer      | not null, primary key         |
-| `user_id`              | integer      | not null, indexed, foreign key|
+| `user_id`              | integer      | not null, indexed, foreign key, [:user_id, :friend_id], unique: true|
 | `friend_id`            | integer      | not null, indexed, foreign key|
 | `friendship_confirmed` | boolean      | not null                      |
 * index on `user_id`
