@@ -46,7 +46,8 @@
         amount: 75.50,
         loanerId: 1,
         borrowewId: 2,
-        splitType: "half"
+        splitType: "half",
+        comments: [1]
       },
       2: {
         id: 2,
@@ -55,7 +56,8 @@
         amount: 70.50,
         loanerId: 1,
         borrowerId: 3,
-        splitType: "full-amount"
+        splitType: "full-amount",
+        comments: [2]
       }
     },
     comments: {
