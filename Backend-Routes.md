@@ -8,6 +8,7 @@
 ### `friends`
 * `GET /api/friends/:id` - returns the all bill history with the associated user
 * `POST /api/friends` - make a new friend request
+* `DESTROY /api/friends/:id` - remove a friend
 
 ### `session`
 * `POST /api/session` - log in
