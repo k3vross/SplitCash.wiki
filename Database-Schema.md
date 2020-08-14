@@ -24,6 +24,7 @@
 * index on `user_id`
 * index on `friend_id`
 * friend_id references `users`
+* validates_uniqueness_of `:user_id, scope: :friend_id`
 
 <br>
 
