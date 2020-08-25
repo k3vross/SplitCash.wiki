@@ -41,17 +41,15 @@
     bills: {
       1: {
         id: 1,
-        category: "food",
         description: "taco bell",
         amount: 75.50,
         loanerId: 1,
-        borrowewId: 2,
+        borrowerId: 2,
         splitType: "half",
         comments: [1]
       },
       2: {
         id: 2,
-        category: "bills",
         description: "pg&e",
         amount: 70.50,
         loanerId: 1,
