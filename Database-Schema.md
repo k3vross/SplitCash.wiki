@@ -32,17 +32,16 @@
 | **column name**   | **datatype** | **details**                   |
 | :---              |    :----:    |          ---:                 |
 | `id`              | integer      | not null, primary key         |
-| `category`        | string       | not null, indexed             |
+| `description`     | string       | not null                      |
 | `amount`          | integer      | not null                      |
 | `user_id`         | integer      | not null, indexed, foreign key|
 | `friend_id`       | integer      | not null, indexed, foreign key|
-| `split_type`      | string       | not null, indexed             |
+| `split_type`      | string       | not null                      |
 | `created_at`      | datetime     | not null                      |
 | `updated_at`      | datetime     | not null                      |
 
 * index on `user_id`
 * index on `friend_id`
-* index on `split_type`
 * friend_id references `users`
 
 <br>
