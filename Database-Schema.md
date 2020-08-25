@@ -34,14 +34,12 @@
 | `id`              | integer      | not null, primary key         |
 | `category`        | string       | not null, indexed             |
 | `amount`          | integer      | not null                      |
-| `description`     | string       | not null                      |
 | `user_id`         | integer      | not null, indexed, foreign key|
 | `friend_id`       | integer      | not null, indexed, foreign key|
 | `split_type`      | string       | not null, indexed             |
 | `created_at`      | datetime     | not null                      |
 | `updated_at`      | datetime     | not null                      |
 
-* index on `category`
 * index on `user_id`
 * index on `friend_id`
 * index on `split_type`
